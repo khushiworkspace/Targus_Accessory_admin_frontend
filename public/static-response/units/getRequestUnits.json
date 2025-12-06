@@ -1,0 +1,113 @@
+{
+  "status": true,
+  "data": [
+    {
+      "id": "4",
+      "name": "kg",
+      "regions": "[US,UK]",
+      "supported_values": "9jctl",
+      "created_at": "11/05/21 11:35 PM",
+      "updated_at": "10/03/23 11:02 PM",
+      "deleted_at": "10/03/25 11:24 AM",
+      "created_by": "AdminUser"
+    },
+    {
+      "id": "5",
+      "name": "lb",
+      "regions": "[US,CA]",
+      "supported_values": "5hjm8",
+      "created_at": "11/06/21 12:45 AM",
+      "updated_at": "10/04/23 2:18 PM",
+      "deleted_at": null,
+      "created_by": "User123"
+    },
+
+    {
+      "id": "6",
+      "name": "cm",
+      "regions": "[UK,FR]",
+      "supported_values": "7kut9",
+      "created_at": "11/07/21 3:25 AM",
+      "updated_at": "10/05/23 5:53 AM",
+      "deleted_at": null,
+      "created_by": "User457"
+    },
+
+    {
+      "id": "7",
+      "name": "m",
+      "regions": "[US,CA,UK,FR]",
+      "supported_values": "3fgh7",
+      "created_at": "11/08/21 8:15 PM",
+      "updated_at": "10/06/23 11:11 PM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "8",
+      "name": "gal",
+      "regions": "[US]",
+      "supported_values": "2acdf",
+      "created_at": "11/09/21 5:30 AM",
+      "updated_at": "10/07/23 4:02 PM",
+      "deleted_at": null,
+      "created_by": "User789"
+    },
+
+    {
+      "id": "9",
+      "name": "oz",
+      "regions": "[US,CA,UK,FR]",
+      "supported_values": "1pqr6",
+      "created_at": "11/10/21 9:00 PM",
+      "updated_at": "10/08/23 7:45 AM",
+      "deleted_at": null,
+      "created_by": "User456"
+    },
+
+    {
+      "id": "10",
+      "name": "in",
+      "regions": "[US,CA]",
+      "supported_values": "4defg",
+      "created_at": "11/11/21 2:10 PM",
+      "updated_at": "10/09/23 9:30 PM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "11",
+      "name": "ft",
+      "regions": "[UK,FR]",
+      "supported_values": "6ijkl",
+      "created_at": "11/12/21 7:45 AM",
+      "updated_at": "10/10/23 12:15 PM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "12",
+      "name": "km",
+      "regions": "[US,CA,UK]",
+      "supported_values": "8mnop",
+      "created_at": "11/13/21 1:20 AM",
+      "updated_at": "10/11/23 6:25 AM",
+      "deleted_at": null,
+      "created_by": "User456"
+    },
+
+    {
+      "id": "13",
+      "name": "lb",
+      "regions": "[FR]",
+      "supported_values": "9qrst",
+      "created_at": "11/14/21 6:55 PM",
+      "updated_at": "10/12/23 9:50 PM",
+      "deleted_at": null,
+      "created_by": "User123"
+    }
+  ]
+}

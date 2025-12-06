@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Product Module",
+        "value": "product",
+        "isSelected": false
+
+    },
+    {
+        "name": "Quiz Module",
+        "value": "quiz",
+        "isSelected": false
+
+    },
+    {
+        "name": "Subcategory Module",
+        "value": "subcategory",
+        "isSelected": false
+
+    },
+    {
+        "name": "Category Module",
+        "value": "category",
+        "isSelected": false
+
+    }
+]

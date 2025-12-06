@@ -1,0 +1,41 @@
+{"response":{
+  "data":{
+    "status": true,
+    "message": "The user is Logged in",
+    "data": {
+      "email": "targusadmin.com",
+      "password": "nba",
+      "api_token": "$2y$10$rrQvQ5MIhJEY7ZkVM1jXQ.PY.zj9C/Z.PN9elVtvVCQlAl0HwJhou",
+      "permissions": [
+        "dashboard:add",
+        "dashboard:view",
+        "dashboard:delete",
+        "auth:add",
+        "auth:view",
+        "auth:delete",
+        "demo:add",
+        "demo:view",
+        "demo:delete",
+        "usermanagement:add",
+        "usermanagement:view",
+        "usermanagement:delete",
+        "adduser:add",
+        "adduser:view",
+        "adduser:delete",
+        "edituser:add",
+        "edituser:view",
+        "edituser:delete",
+        "users:add",
+        "users:view",
+        "users:delete"
+      ]
+    },
+    "api_token": "$2y$10$rrQvQ5MIhJEY7ZkVM1jXQ.PY.zj9C/Z.PN9elVtvVCQlAl0HwJhou",
+   
+    "errors": {
+      "email": "The email is not correct",
+      "password": "The password is not correct"
+    }
+ }
+}
+}

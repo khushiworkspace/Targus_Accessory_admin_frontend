@@ -1,0 +1,69 @@
+{
+  "status": true,
+  "data": [
+    {
+      "id": "5",
+      "Attribute_Name": "Length",
+      "Supported_Units": "metre,foot,centimetres,millimetres",
+      "Created_At":"11/04/21 10:35 PM",
+      "Modified_At":"11/04/21 11:35 PM"
+    },
+     {
+      "id": "6",
+      "Attribute_Name": "Weight",
+      "Supported_Units": "kilogram,pound,gram,ounce",
+      "Created_At": "11/04/21 10:45 PM",
+      "Modified_At": "11/04/21 11:45 PM"
+      },
+     {
+      "id": "7",
+      "Attribute_Name": "Breadth",
+      "Supported_Units": "metre,foot,centimetres,millimetres",
+      "Created_At": "11/04/21 10:55 PM",
+      "Modified_At": "11/04/21 11:55 PM"
+      },
+      {
+      "id": "8",
+      "Attribute_Name": "Height",
+      "Supported_Units": "metre,foot,centimetres,millimetres",
+      "Created_At": "11/04/21 11:05 PM",
+      "Modified_At": "11/04/21 12:05 AM"
+      },
+      {
+      "id": "9",
+      "Attribute_Name": "Power",
+      "Supported_Units": "watt,kilowatt,horsepower",
+      "Created_At": "11/04/21 11:15 PM",
+      "Modified_At": "11/04/21 12:15 AM"
+      },
+      {
+      "id": "10",
+      "Attribute_Name": "Diameter",
+      "Supported_Units": "metre,foot,centimetres,millimetres",
+      "Created_At": "11/04/21 11:25 PM",
+      "Modified_At": "11/04/21 12:25 AM"
+      },
+      {
+      "id": "11",
+      "Attribute_Name": "Resolution",
+      "Supported_Units": "pixels",
+      "Created_At": "11/04/21 11:35 PM",
+      "Modified_At": "11/04/21 12:35 AM"
+      },
+     {
+      "id": "12",
+      "Attribute_Name": "Style",
+      "Supported_Units": "colors",
+      "Created_At": "11/04/21 11:45 PM",
+      "Modified_At": "11/04/21 12:45 AM"
+      },
+      {
+      "id": "13",
+      "Attribute_Name": "Ports",
+      "Supported_Units": "USB 3.1, USB 3.2, USB 2",
+      "Created_At": "11/04/21 11:55 PM",
+      "Modified_At": "11/04/21 12:55 AM"
+      }
+      
+  ]
+}

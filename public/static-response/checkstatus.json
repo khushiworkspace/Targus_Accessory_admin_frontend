@@ -1,0 +1,16 @@
+{
+    "status": false,
+    "data": {
+        "email": "Jhon@test.com",
+        "firstName": "Jhon",
+        "lastName": "Doe",
+        "permissions": [
+            "users:add",
+            "users:view",
+            "users:delete"
+        ]
+    },
+    "message": "Session not expired",
+    "token": "some api token",
+    "refreshToken": "Some refresh token"
+}

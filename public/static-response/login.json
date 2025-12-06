@@ -1,0 +1,42 @@
+{
+    "status": true,
+    "data": {
+        "email": "Jhon@test.com",
+        "firstName": "Jhon",
+        "lastName": "Doe",
+        "permissions": [
+            "users:add",
+            "users:view",
+            "users:delete",
+            "auth:add",
+            "auth:view",
+            "auth:delete",
+            "dashboard:dashboard",
+            "translations:add",
+            "translations:view",
+            "translations:delete",
+            "languages:add",
+            "languages:view",
+            "languages:delete",
+            "demo:add",
+            "demo:view",
+            "demo:delete",
+            "adduser:add",
+            "adduser:view",
+            "adduser:delete",
+            "edituser:add",
+            "edituser:view",
+            "edituser:delete",
+            "region:add",
+            "region:edit",
+            "region:delete",
+            "unit:add",
+            "unit:edit",
+            "unit:delete"
+            
+        ]
+    },
+    "message": "Login Successfully",
+    "token": "some api token",
+    "refreshToken": "Some refresh token"
+}

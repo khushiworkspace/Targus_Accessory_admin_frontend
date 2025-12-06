@@ -1,0 +1,54 @@
+.col-lg-2 .alt-value:hover,
+.col-lg-2.alt-value:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.5);
+    max-width: none;
+    position:absolute;
+    transition: transform 0.3s ease; /* Optional: Add a transition effect for smooth scaling */
+}
+
+.col-lg-2 .alt-value,
+.col-lg-2.alt-value {
+    max-width: 13ch;
+   
+}
+
+
+.col-lg-2 .alt-value .add,
+.col-lg-2.alt-value .add {
+    display: none;
+}
+
+.col-lg-2 .alt-value:hover .add,
+.col-lg-2.alt-value:hover .add {
+    display: block;
+    /* Add any additional styles for the button when it's visible */
+}
+
+.group-header {
+    background-color: #f5f5f5;
+    padding: 10px;
+   
+    
+  }
+  
+  .group-header h3 {
+    margin: 0;
+    font-size: 1.2em;
+  }
+
+
+
+  .animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}

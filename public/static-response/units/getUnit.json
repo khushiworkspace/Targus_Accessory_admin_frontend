@@ -1,0 +1,17 @@
+{
+  "status": true,
+  "message": "unit Fetched Successfully",
+  "data": {
+    "name": "lb",
+    "status": { "value": "active", "label": "Active" },
+    "regions": 
+      [
+        { "name": "UK", "id": "1" },
+        { "name": "US", "id": "2" }
+      ]
+    
+  },
+  "errors": {
+    "message": "in correct user"
+  }
+}

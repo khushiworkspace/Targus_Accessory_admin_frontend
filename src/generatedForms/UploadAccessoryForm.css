@@ -1,0 +1,78 @@
+/* App.css */
+
+/* .slide-in {
+    animation: slide-in 0.5s ease-in-out forwards;
+}
+
+.slide-out {
+    animation: slide-out 0.5s ease-in-out forwards;
+    overflow: hidden;
+}
+
+@keyframes slide-in {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-out {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(100%);
+    }
+} */
+
+.fade-in {
+    opacity: 0;
+    animation: fadeInAnimation 0.5s forwards;
+    animation-delay: 0.5s;
+}
+
+.fade-out {
+    opacity: 1;
+    animation: fadeOutAnimation 0.5s forwards;
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeInAnimation {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOutAnimation {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+
+.custom-modal-height .modal-dialog {
+    max-height: 90vh; /* Modal box ka max height */
+}
+
+.custom-modal-height .modal-content {
+    height: 80vh; /* Actual modal content ki height */
+    overflow-y: auto; /* Agar content zyada ho to scroll ho jaye */
+}
+
+.product-suggestions {
+    z-index: 10000 !important;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }

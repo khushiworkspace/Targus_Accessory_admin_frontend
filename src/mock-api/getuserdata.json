@@ -1,0 +1,21 @@
+{
+    "response":{
+    "data":{
+      "status": true,
+      "message": "User Fetched Successfully",
+      "data": {
+        "email":"123@xyz.com",
+        "firstname":"John",
+        "lastname":"Doe",  
+        "department":"Sales",
+        "role":{"value": "admin", "label": "Admin" },
+        "status":{"value": "active", "label": "Active" },
+        "contact":"1234567896"
+      },
+      "errors": {
+        "message": "in correct user"
+     
+      }
+   }
+  }
+  }

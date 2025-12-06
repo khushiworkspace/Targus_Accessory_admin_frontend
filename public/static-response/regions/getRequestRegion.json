@@ -1,0 +1,132 @@
+{
+  "status": true,
+  "data": [
+    {
+      "id": "8",
+      "name": "AUS",
+      "notes": "Massive Discounts",
+      "language": "English",
+      "url": "https://au.targus.com",
+      "status": "Active",
+      "created_at": "11/04/21 10:35 PM",
+      "updated_at": "10/02/23 10:02 PM",
+      "deleted_at": "10/02/25 10:18 AM",
+      "created_by": "User964"
+    },
+    {
+      "id": "7",
+      "name": "UK",
+      "notes": "Restructuring",
+      "language": "English",
+      "url": "https://uk.targus.com",
+      "status": "Active",
+      "created_at": "11/05/21 11:35 PM",
+      "updated_at": "10/03/23 11:02 PM",
+      "deleted_at": "10/03/25 11:24 AM",
+      "created_by": "AdminUser"
+    },
+    {
+      "id": "22",
+      "name": "Spain",
+      "notes": "New products added",
+      "language": "Spanish",
+      "url": "https://esp.targus.com",
+      "status": "InActive",
+      "created_at": "06/01/22 10:20 AM",
+      "updated_at": "04/05/23 02:45 PM",
+      "deleted_at": null,
+      "created_by": "User123"
+    },
+
+    {
+      "id": "56",
+      "name": "India",
+      "notes": "Holiday sale coming soon",
+      "language": "Hindi",
+      "url": "https://ind.targus.com",
+      "status": "Active",
+      "created_at": "12/09/22 05:15 PM",
+      "updated_at": "03/04/23 11:55 AM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "37",
+      "name": "Japan",
+      "notes": "New payment options available",
+      "language": "Japanese",
+      "url": "https://jpn.targus.com",
+      "status": "InActive",
+      "created_at": "02/03/22 09:30 AM",
+      "updated_at": "29/04/23 07:10 AM",
+      "deleted_at": null,
+      "created_by": "User456"
+    },
+
+    {
+      "id": "78",
+      "name": "Brazil",
+      "notes": "Site maintenance scheduled",
+      "language": "Portuguese",
+      "url": "https://brazil.targus.com",
+      "status": "Active",
+      "created_at": "23/11/22 02:40 PM",
+      "updated_at": "01/05/23 03:20 PM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "49",
+      "name": "South Africa",
+      "notes": "Limited-time promotion ending soon",
+      "language": "English",
+      "url": "https://sa.targus.com",
+      "status": "Active",
+      "created_at": "18/07/22 08:50 AM",
+      "updated_at": "05/05/23 10:30 AM",
+      "deleted_at": null,
+      "created_by": "User789"
+    },
+
+    {
+      "id": "63",
+      "name": "Mexico",
+      "notes": "New arrivals in stock",
+      "language": "Spanish",
+      "url": "https://mex.targus.com",
+      "status": "Active",
+      "created_at": "04/01/23 04:25 PM",
+      "updated_at": "07/05/23 09:15 AM",
+      "deleted_at": null,
+      "created_by": "AdminUser"
+    },
+
+    {
+      "id": "11",
+      "name": "France",
+      "notes": "Site redesign in progress",
+      "language": "French",
+      "url": "https://frn.targus.com",
+      "status": "InActive",
+      "created_at": "09/12/21 11:20 AM",
+      "updated_at": "06/05/23 01:50 PM",
+      "deleted_at": null,
+      "created_by": "User123"
+    },
+
+    {
+      "id": "94",
+      "name": "Russia",
+      "notes": "New product reviews added",
+      "language": "Russian",
+      "url": "https://rsa.targus.com",
+      "status": "Active",
+      "created_at": "29/03/23 07:30 AM",
+      "updated_at": "08/05/23 12:10 PM",
+      "deleted_at": null,
+      "created_by": "User457"
+    }
+  ]
+}

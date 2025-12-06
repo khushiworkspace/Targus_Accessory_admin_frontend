@@ -1,0 +1,10 @@
+.select-component-list-item {
+    cursor: pointer;
+    padding: 5px;
+    margin: 0;
+  }
+  
+  .select-component-list-item:hover {
+    background-color: #0096fb;
+    color: white;
+  }

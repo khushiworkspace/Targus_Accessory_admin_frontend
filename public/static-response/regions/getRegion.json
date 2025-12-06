@@ -1,0 +1,14 @@
+{
+  "status": true,
+  "message": "region Fetched Successfully",
+  "data": {
+    "name": "AUS",
+    "notes": "Massive Discounts",
+    "language": { "value": "spanish", "label": "Spanish" },
+    "url": "https://au.targus.com",
+    "status": { "value": "active", "label": "Active" }
+  },
+  "errors": {
+    "message": "in correct user"
+  }
+}

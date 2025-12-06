@@ -1,0 +1,48 @@
+{
+    "categories": [
+      {
+        "purpose": "Laptop",
+        "brands": [
+          { "brandName": "APPLE" },
+          { "brandName": "DELL" },
+          { "brandName": "HP" },
+          { "brandName": "LENOVO" },
+          { "brandName": "ASUS" },
+          { "brandName": "ACER" },
+          { "brandName": "MICROSOFT" },
+          { "brandName": "MSI" },
+          { "brandName": "SAMSUNG" },
+          { "brandName": "RAZER" }
+        ]
+      },
+      {
+        "purpose": "Computer Monitor",
+        "brands": [
+          { "brandName": "DELL" },
+          { "brandName": "LG" },
+          { "brandName": "SAMSUNG" },
+          { "brandName": "ASUS" },
+          { "brandName": "ACER" },
+          { "brandName": "HP" },
+          { "brandName": "BENQ" },
+          { "brandName": "PHILIPS" },
+          { "brandName": "AOC" },
+          { "brandName": "VIEWSONIC" }
+        ]
+      },
+      {
+        "purpose": "Tablet",
+        "brands": [
+          { "brandName": "APPLE" },
+          { "brandName": "SAMSUNG" },
+          { "brandName": "AMAZON" },
+          { "brandName": "MICROSOFT" },
+          { "brandName": "LENOVO" },
+          { "brandName": "HUAWEI" },
+          { "brandName": "ASUS" },
+          { "brandName": "GOOGLE" }
+        ]
+      }
+    ]
+  }
+  

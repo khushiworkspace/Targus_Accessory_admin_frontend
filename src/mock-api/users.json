@@ -1,0 +1,35 @@
+
+{
+    "response":{
+    "data":{
+      "status": true,
+      "message": "Following are the users",
+      "data": [{
+        "id": 1,
+        "name": "Jesse boudreau",
+        "email": "Jesse@mail.com",
+        "adderss": "South street",
+        "status": "Active"
+    }, {
+        "id": 2,
+        "name": "John roy",
+        "email": "john@mail.com",
+        "adderss": "North street",
+        "status": "Inactive"
+    }, {
+        "id": 3,
+        "name": "Robert williams",
+        "email": "robert@mail.com",
+        "adderss": "East street",
+        "status": "Active"
+    }, {
+        "id": 4,
+        "name": "Mani dsouza",
+        "email": "mani@mail.com",
+        "adderss": "West street",
+        "status": "Inactive"
+    }]
+ 
+   }
+  }
+  }

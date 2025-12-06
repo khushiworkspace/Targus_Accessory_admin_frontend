@@ -1,0 +1,74 @@
+
+
+
+.card-container1 {
+	background-color: white;
+	min-width: 350px;
+	max-width: 600px;
+	height: auto;
+	border-radius: 14px;
+	box-shadow: 0px 10px 30px hsl(260, 24%, 80%);
+}
+
+.header1 {
+	background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDarSqlcseRODZSpVC4DeD_t_azdcOIB4oE38vcoVNivobMF8iMHcbQ5M6_lp3T4Zc25s&usqp=CAU");
+	background-position: 0px 0px;
+	background-repeat: repeat;
+	background-size: contain;
+	text-align: center;
+	border-top-left-radius: 14px;
+	border-top-right-radius: 14px;
+}
+
+.img1 {
+	margin: auto;
+	width: 100px;
+	border: solid white 4px;
+	border-radius: 50%;
+	margin-top: 75px;
+}
+
+.bold-text1 {
+	font-weight: bold;
+	font-size: 1.1rem;
+	text-align: center;
+	padding: 10px 20px 0px 20px;
+}
+
+.normal-text1 {
+	font-weight: normal;
+	font-size: 0.95rem;
+	color: hsl(0, 0%, 50%);
+	text-align: center;
+	padding-bottom: 10px;
+}
+
+/* SOCIAL STATS */
+.smaller-text1 {
+	font-weight: normal;
+	font-size: 0.7rem;
+	color: hsl(0, 0%, 50%);
+	text-align: center;
+	letter-spacing: 1px;
+	padding-bottom: 20px;
+	line-height: 5px;
+}
+
+.social-container1 {
+	display: flex;
+	border-top: solid rgb(206, 206, 206) 1px;
+	text-align: center;
+    
+}
+
+.followers1 {
+	flex: 1;
+}
+
+.likes1 {
+	flex: 1;
+}
+
+.photos1 {
+	flex: 1;
+}
